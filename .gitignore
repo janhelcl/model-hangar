@@ -1,0 +1,4 @@
+*.gguf
+*.gguf_file
+*.partial
+.env
