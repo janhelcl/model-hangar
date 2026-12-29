@@ -1,6 +1,0 @@
-{
-  "name": "Qwen4-35B-A3B",
-  "source": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-  "format": "GGUF",
-  "weights_env": "QWEN4_GGUF"
-}
