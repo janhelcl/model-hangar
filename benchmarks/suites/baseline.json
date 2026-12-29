@@ -1,0 +1,6 @@
+{
+  "prompt_tokens": [512, 4096],
+  "generation_tokens": [128],
+  "depths": [0],
+  "repetitions": 5
+}

@@ -1,0 +1,6 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "vram_gib": 24,
+  "gpu_count": 1,
+  "backend": "CUDA"
+}
